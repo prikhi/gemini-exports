@@ -2,6 +2,8 @@
 
 ## master
 
+* Bump `base64` dependency max version.
+
 
 ## v0.1.0.3
 
